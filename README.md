@@ -29,7 +29,7 @@ The application performs the following tasks:
 2. Run the application:
 
    ```bash
-   python main.py
+   python get_data.py
    ```
 
 ## Output
